@@ -1,0 +1,29 @@
+/* Emberline Tactics — page shell. The game itself is one canvas; this only
+   centres it on a dark ember backdrop and scales it to the window. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10150f; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(1100px 620px at 50% 38%, #24301f 0%, #141a16 58%, #0c100d 100%);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+#stage { width: min(1280px, 100vw); padding: 10px; }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px #3d5040;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  color: #b9c2ae;
+  font-size: 13px;
+  text-align: center;
+  margin: 10px 0 0;
+}
